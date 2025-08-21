@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BulkCaseProcessor", "BulkCaseProcessor\BulkCaseProcessor.csproj", "{804E3F79-420B-426A-8105-17EFF397F956}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{804E3F79-420B-426A-8105-17EFF397F956}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{804E3F79-420B-426A-8105-17EFF397F956}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{804E3F79-420B-426A-8105-17EFF397F956}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{804E3F79-420B-426A-8105-17EFF397F956}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66F3FAF7-F16A-4557-B2D6-B85E0A102048}
+	EndGlobalSection
+EndGlobal
